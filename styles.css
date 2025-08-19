@@ -1,0 +1,44 @@
+/* HosterIA Design System (MVP) */
+:root{
+  --color-primary:#0A2463; /* Azul profundo */
+  --color-secondary:#2E8E89; /* Verde esmeralda */
+  --color-accent:#FF6B35; /* Naranja cálido */
+  --neutral-0:#FFFFFF;
+  --neutral-50:#F5F7FA;
+}
+*{ box-sizing:border-box }
+html,body{ height:100% }
+body{
+  font-family:'Open Sans', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+}
+.h-font{ font-family:'Montserrat', 'Open Sans', sans-serif }
+.brand-gradient{
+  background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+}
+.btn{
+  border-radius: 9999px;
+  padding: .875rem 1.25rem;
+  font-weight: 600;
+  transition: transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+}
+.btn-primary{
+  background: var(--color-accent);
+  color: white;
+}
+.btn-primary:hover{ transform: translateY(-1px); box-shadow: 0 8px 24px rgba(255,107,53,.25) }
+.card{
+  background:white;
+  border-radius:1rem;
+  box-shadow:0 6px 24px rgba(10,36,99,.08);
+  border:1px solid #eef1f7;
+}
+.badge{ font-size:.75rem; padding:.25rem .5rem; border-radius:9999px; background:#eaf8f7; color:#11615d }
+.kpi{ font-variant-numeric: tabular-nums; }
+a{ color: var(--color-primary) }
+input, select{ outline: none }
+.hero-bg{
+  background: radial-gradient(1200px 500px at 10% -20%, rgba(46,142,137,.25), transparent 60%),
+              radial-gradient(900px 500px at 90% -10%, rgba(10,36,99,.25), transparent 60%);
+}
+/* Simple container widths to mimic Airbnb spacious layout */
+.container{ max-width: 1120px; margin: 0 auto; padding-left: 1rem; padding-right: 1rem }
